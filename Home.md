@@ -9,6 +9,7 @@ Ideas:
 Starting point:
 * https://www.reddit.com/r/godot/comments/uwo99g/game_of_life_with_a_compute_shader/
 * https://github.com/snailrhymer/Compute-Life
+* Uses this: https://docs.godotengine.org/en/stable/tutorials/shaders/compute_shaders.html
 
 Maybe:
 * https://github.com/tavurth/godot-game-of-life/blob/master/GameOfLife.shader
