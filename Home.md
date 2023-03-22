@@ -7,5 +7,10 @@ Ideas:
 * Efficient calculations...
 
 Starting point:
-https://www.reddit.com/r/godot/comments/uwo99g/game_of_life_with_a_compute_shader/
-https://github.com/snailrhymer/Compute-Life
+* https://www.reddit.com/r/godot/comments/uwo99g/game_of_life_with_a_compute_shader/
+* https://github.com/snailrhymer/Compute-Life
+
+Maybe:
+* https://github.com/tavurth/godot-game-of-life/blob/master/GameOfLife.shader
+* https://github.com/jmpichardo/godot-game-of-life-shader/tree/master/game
+* https://www.alanzucconi.com/2016/03/16/cellular-automata-with-shaders/
